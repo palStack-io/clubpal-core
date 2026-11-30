@@ -37,7 +37,7 @@ export default function AppShell({ children, activeRoute, user: userProp, groupC
         {children}
         {/* Footer */}
         <div className="cp-footer">
-          <img src="/palStack.png" alt="palStack" style={{ height: '12px', objectFit: 'contain', opacity: 0.5 }} />
+          <img src="/palStack.png?v=2611" alt="palStack" style={{ height: '12px', objectFit: 'contain', opacity: 0.5 }} />
           <span style={{ fontSize: '11px', color: 'var(--t4)' }}>Part of</span>
           <a
             href="https://palstack.io"

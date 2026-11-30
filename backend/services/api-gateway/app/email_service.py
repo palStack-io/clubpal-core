@@ -29,7 +29,7 @@ def _base(subject: str, content: str, app_url: str) -> str:
               <table cellpadding="0" cellspacing="0" role="presentation">
                 <tr>
                   <td style="width:32px;height:32px;border-radius:8px;vertical-align:middle;">
-                    <img src="{app_url}/clubPal.png" alt="CP" width="32" height="32"
+                    <img src="{app_url}/clubPal.png?v=2611" alt="CP" width="32" height="32"
                          style="border-radius:8px;display:block;" />
                   </td>
                   <td style="padding-left:10px;font-size:19px;font-weight:900;color:#ffffff;

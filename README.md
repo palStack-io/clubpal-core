@@ -1,15 +1,32 @@
-<div align="center">
-  <img width="120" height="120" alt="gatherPal" src="web/public/clubPal.png" />
-  <h1>gatherPal Core</h1>
-  <p><strong>Your friend group, without the admin.</strong></p>
-  <p>
-    <a href="#quick-start">Quick start</a> ·
-    <a href="https://palstack.io/gatherpal">Website</a> ·
-    <a href="https://clubdemo.palstack.io">Live demo (hosted)</a> ·
-    <a href="https://discord.gg/mcgcp7RdYs">Discord</a>
-  </p>
-  <p><a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue"></a></p>
-</div>
+<p align="center">
+  <img src="assets/gatherpal-mark.png" width="112" alt="The gatherPal mark">
+</p>
+
+<h1 align="center">gatherPal Core</h1>
+
+<p align="center">
+  <strong>Your friend group, without the admin.</strong><br>
+  Whose turn it is to host, plans and invites, rotations, and keeping everyone in the loop.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="license: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-F44562"></a>
+  <a href="#quick-start"><img alt="self-hosted: Docker" src="https://img.shields.io/badge/self--hosted-Docker-555"></a>
+  <a href="https://discord.gg/mcgcp7RdYs"><img alt="chat: Discord" src="https://img.shields.io/badge/chat-Discord-555"></a>
+</p>
+
+<p align="center">
+  <a href="https://clubdemo.palstack.io"><img alt="Try the hosted demo" src="https://img.shields.io/badge/Try%20the%20hosted%20demo-clubdemo-F44562?style=for-the-badge"></a>
+  &nbsp;
+  <a href="#quick-start"><img alt="Self-host it" src="https://img.shields.io/badge/Self--host%20it-private%20network%20only-F44562?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> &middot;
+  <a href="https://palstack.io/gatherpal/docs">Documentation</a> &middot;
+  <a href="https://palstack.io/gatherpal">Website</a> &middot;
+  <a href="https://palstack.io">palStack.io</a>
+</p>
 
 > [!CAUTION]
 > **Known security issues: do not expose gatherPal Core to the internet yet.**

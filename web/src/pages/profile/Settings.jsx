@@ -1758,7 +1758,7 @@ function AboutSection() {
         marginBottom: '20px',
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '20px' }}>
-          <img src="/clubPal.png" alt="clubPal" style={{ height: '36px', width: '36px', borderRadius: '8px', objectFit: 'cover' }} />
+          <img src="/clubPal.png?v=2611" alt="clubPal" style={{ height: '36px', width: '36px', borderRadius: '8px', objectFit: 'cover' }} />
           <span style={{ fontSize: '22px', fontWeight: 800, color: 'var(--t1)', letterSpacing: '-0.5px' }}>clubPal</span>
         </div>
 
@@ -1781,7 +1781,7 @@ function AboutSection() {
         padding: '20px',
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px' }}>
-          <img src="/palStack.png" alt="palStack" style={{ height: '24px', objectFit: 'contain' }} />
+          <img src="/palStack.png?v=2611" alt="palStack" style={{ height: '24px', objectFit: 'contain' }} />
           <span style={{ fontSize: '16px', fontWeight: 700, color: 'var(--t1)', letterSpacing: '-0.3px' }}>palStack</span>
         </div>
         <p style={{ fontSize: '13px', color: 'var(--t3)', lineHeight: 1.7, marginBottom: '0' }}>

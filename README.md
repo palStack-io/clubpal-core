@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="license: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-F44562"></a>
+  <a href="LICENSE"><img alt="license: AGPL-3.0-only" src="https://img.shields.io/badge/license-AGPL--3.0--only-F44562"></a>
   <a href="#quick-start"><img alt="self-hosted: Docker" src="https://img.shields.io/badge/self--hosted-Docker-555"></a>
   <a href="https://discord.gg/mcgcp7RdYs"><img alt="chat: Discord" src="https://img.shields.io/badge/chat-Discord-555"></a>
 </p>
@@ -209,7 +209,7 @@ docker compose down -v     # stop AND delete all databases, uploads and local ba
 
 ## Contributing
 
-We have paused code contributions while we work out how to review AI-assisted changes well. Bug reports, ideas and
+We are not taking code contributions for now; see [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports, ideas and
 questions are very welcome: open an [issue](https://github.com/palStack-io/clubpal-core/issues) or join us on
 [Discord](https://discord.gg/mcgcp7RdYs).
 
@@ -217,12 +217,14 @@ Found a security problem? Please report it privately; see [SECURITY.md](https://
 
 ## License
 
-gatherPal Core is licensed under the [GNU Affero General Public License v3.0](LICENSE). You can use, change and
-self-host it freely. If you run a modified version as a network service, you must publish your changes under the
-same licence.
+gatherPal Core is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+You can use it for any purpose, change it and self-host it. If you run a modified version as a network service, you
+must offer its users the source code of your version under the same licence.
 
-gatherPal is built for personal use with your family and friends. To run it commercially, or as a service without
-the AGPL's obligations, contact **support@palstack.io** about a commercial licence.
+If you cannot meet the AGPL's terms, palStack LLC offers a commercial licence: see [COMMERCIAL.md](COMMERCIAL.md).
+The names and logos are not covered by the code licence: see [TRADEMARKS.md](TRADEMARKS.md).
+
+Copyright (c) 2025-2026 palStack LLC.
 
 ---
 

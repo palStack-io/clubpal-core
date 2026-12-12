@@ -11,7 +11,11 @@ import AdminUsersCard from '../../components/admin/AdminUsersCard'
 import { SunIcon, MoonIcon } from '@heroicons/react/24/outline'
 import { authApi } from '../../api/auth'
 import { enrichApi } from '../../api/enrich'
+
 import { GoogleLogin } from '@react-oauth/google'
+
+// Where users can get this deployment's source (AGPL-3.0 s.13). Forks that change the code must point it at their own source.
+const SOURCE_URL = import.meta.env.VITE_SOURCE_URL || 'https://github.com/palStack-io/clubpal-core'
 
 const NAV_SECTIONS = [
   { group: 'Account', items: [
@@ -1787,6 +1791,26 @@ function AboutSection() {
         <p style={{ fontSize: '13px', color: 'var(--t3)', lineHeight: 1.7, marginBottom: '0' }}>
           clubPal is part of palStack — a collection of privacy-first tools built to make everyday life a little easier.
           Self-host for complete control or use our managed hosting. No tracking, no data harvesting.
+        </p>
+      </div>
+
+      {/* Source code and licence (AGPL-3.0 section 13: users of a network service can get its source) */}
+      <div style={{
+        background: 'var(--s1)',
+        border: '1px solid var(--glass)',
+        borderRadius: '12px',
+        padding: '20px',
+        marginTop: '16px',
+      }}>
+        <div style={{ fontSize: '16px', fontWeight: 700, color: 'var(--t1)', letterSpacing: '-0.3px', marginBottom: '8px' }}>
+          Source code and licence
+        </div>
+        <p style={{ fontSize: '13px', color: 'var(--t3)', lineHeight: 1.7, marginBottom: '0' }}>
+          gatherPal Core is free software under the GNU Affero General Public License, version 3 only.
+          You can get the source code of the version running here, change it and share it under the same licence.{' '}
+          <a href={SOURCE_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--rose)' }}>
+            Get the source code
+          </a>
         </p>
       </div>
     </div>

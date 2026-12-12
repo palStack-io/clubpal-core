@@ -27,7 +27,7 @@ python-dotenv==1.2.2
 python-dateutil==2.9.0
 
 # Object Storage
-Pillow==12.2.0
+Pillow==13.0.0
 
 # Cache
 cachetools==5.5.0
